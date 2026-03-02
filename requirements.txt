@@ -1,0 +1,31 @@
+# IKEA 3DGS Virtual Staging - Python Dependencies
+
+# Core
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# 3D Processing
+open3d>=0.17.0
+trimesh>=3.21.0
+pygltflib>=1.14.0
+numpy>=1.21.0
+scipy>=1.9.0
+plyfile>=0.8.0
+
+# Deep Learning & CLIP
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+clip@git+https://github.com/openai/CLIP.git
+
+# Image Processing
+pillow>=9.0.0
+
+# Utilities
+tqdm>=4.64.0
+pyyaml>=6.0
+
+# ATISS (Optional - for advanced scene synthesis)
+# Note: ATISS requires specific setup, see: https://github.com/NVlabs/ATISS
+# scene_synthesis @ git+https://github.com/NVlabs/ATISS.git
